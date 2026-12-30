@@ -1,0 +1,1 @@
+import{j as o}from"./react-b-LQycbr.js";import{H as t,d as s,w as e}from"./Outfits-q5fIeo8H.js";import"./contracts-HOIqEeBO.js";import"./slots-5OwEqQxB.js";import"./index-DryxpL1Z.js";import"./index-BG85pvUC.js";function d({pack:r}){return o.jsx(t,{bust:!0,dress:s(e(r),r)})}export{d as default};
